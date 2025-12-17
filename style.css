@@ -1,0 +1,64 @@
+ *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+    body{background:#ffffff;color:#111}
+
+    header{
+      background:#7c0505;
+      color:#fff;
+      display:flex;
+      justify-content:space-between;
+      padding:16px 30px;
+      align-items:center;
+    }
+    header h2{font-size:24px;font-weight:700}
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-weight:bold;
+    }
+    .hero{
+      height:430px;
+      background:url(https://i.redd.it/ocv80fhvsfk91.jpg); 
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-shadow:0 0 8px black;
+    }
+    .hero h1{font-size:50px;font-weight:800}
+    .hero p{margin-top:10px;font-size:20px}
+
+    .about{
+      background-color: rgb(150, 140, 140);
+      padding:40px;
+      margin:auto;
+      text-align:center;
+    }
+    .about h2{font-size:32px;margin-bottom:15px;color:#cc0000}
+    .about p{font-size:18px;line-height:1.7;color:#333}
+
+
+    .work{
+      padding:40px;background:rgb(150,140,140 );
+    }
+    .work h2{text-align:center;margin-bottom:30px;color:#cc0000;font-size:28px}
+    .cards{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+    }
+    .card{
+      color: azure;
+      width:220px;
+      background:rgb(83, 64, 64);
+      border-radius:22px;
+      padding:15px;
+      text-align:center;
+      box-shadow:0 4px 12px rgba(58, 57, 59, 0.1);
+    }
+    .card img{width:100%;border-radius:10px;margin-bottom:10px}
+
